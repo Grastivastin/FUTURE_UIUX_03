@@ -1,5 +1,5 @@
-# FUTURE_UIUX_03
-# UI/UX Task 3 – Collaborative Design Platform for Freelancers
+
+# UI/UX  – 🖥️Collaborative Design Platform for Freelancers🖥️
 
 ## Project Overview
 This project was completed as part of Task 3 of the Future Interns UI/UX Internship.
